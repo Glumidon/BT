@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Specializations\Commands\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BloomTalent.Catalogs.Domain\BloomTalent.Catalogs.Domain.csproj" />
+    <ProjectReference Include="..\BloomTalent.Shared.Kernel\BloomTalent.Shared.Kernel.csproj" />
+  </ItemGroup>
+
+</Project>

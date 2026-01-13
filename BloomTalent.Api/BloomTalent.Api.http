@@ -1,0 +1,6 @@
+@BloomTalent.Api_HostAddress = http://localhost:5237
+
+GET {{BloomTalent.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
